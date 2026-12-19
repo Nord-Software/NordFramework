@@ -81,10 +81,13 @@ rather than an incompatible repository-wide rename.
 
 ## Building
 
-Use the native NordOS development profile when developing
-on NordOS:
+For the independent NordOS workspace, use the pinned inputs in the
+[Forge development guide](https://github.com/serjykalstryke/NordOS/blob/main/docs/DEVELOPMENT.md). Stage the Toolkit with `./forge sdk`
+from the NordOS checkout, then use the independent
+`implementations/nordos-independent/development/nord-dev` launcher to
+run native build commands. It does not take a profile flag.
 
-    nord-dev --profile native
+On the earlier profile-based SDK, use `nord-dev --profile native`.
 
 Conventional Linux development requires a matching Nord Toolkit
 SDK, CMake, a C++20 compiler, ICU, PNG, PipeWire development
