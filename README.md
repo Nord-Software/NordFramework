@@ -82,7 +82,7 @@ rather than an incompatible repository-wide rename.
 ## Building
 
 For the independent NordOS workspace, use the pinned inputs in the
-[Forge development guide](https://github.com/serjykalstryke/NordOS/blob/main/docs/DEVELOPMENT.md). Stage the Toolkit with `./forge sdk`
+[Forge development guide](https://github.com/Nord-Software/NordOS/blob/main/docs/DEVELOPMENT.md). Stage the Toolkit with `./forge sdk`
 from the NordOS checkout, then use the independent
 `implementations/nordos-independent/development/nord-dev` launcher to
 run native build commands. It does not take a profile flag.
@@ -116,10 +116,10 @@ rather than replacing unrelated system libraries.
 
 ## Related projects
 
-- [NordOS](https://github.com/serjykalstryke/NordOS)
-- [Nord Toolkit](https://github.com/serjykalstryke/NordToolkit)
-- [Nord Settings](https://github.com/serjykalstryke/NordSettings)
-- [Nord Files](https://github.com/serjykalstryke/NordFiles)
+- [NordOS](https://github.com/Nord-Software/NordOS)
+- [Nord Toolkit](https://github.com/Nord-Software/NordToolkit)
+- [Nord Settings](https://github.com/Nord-Software/NordSettings)
+- [Nord Files](https://github.com/Nord-Software/NordFiles)
 
 ## History and license
 
